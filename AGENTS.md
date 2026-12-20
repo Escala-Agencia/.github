@@ -3,7 +3,7 @@
 tipo-repo: producto
 autonomia: 0
 
-Valores por defecto de GitHub para los repos de la organización (formularios, CONTRIBUTING, SECURITY, portada y plantillas de workflow). Las reglas de trabajo son las de `mario-home/AGENTS.md` y `agencia-home/AGENTS.md`; aquí solo lo propio de este repo. Sin plantilla de PR: el cuerpo lo define pstack.
+Valores por defecto de GitHub para los repos de la organización (formularios, CONTRIBUTING, SECURITY, portada y plantillas de workflow). Las reglas de la agencia están en `agencia-home/AGENTS.md`; las de trabajo, en `REGLAS-GLOBALES.md` de `mariomina/mario-nucleo`, y el flujo de PR, en `CONTRIBUTING.md` de este repo; aquí solo lo propio de este repo. Sin plantilla de PR: el cuerpo lo define pstack.
 
 ## Reglas propias
 
